@@ -1,16 +1,16 @@
 ## Hi there 👋
+ I'm Yadu Krishnan kc
+🎓 I'm currently pursuing PG Diploma in Blockchain Technology and learning Web Development.  
+💻 I love building responsive websites using HTML, CSS, and JavaScript.  
+🌱 I’m currently learning React and Node.js.  
+🚀 My goal is to become a full-stack developer.  
 
-<!--
-**yadukc27/yadukc27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔧 Skills
+- Frontend: HTML, CSS, JavaScript  
+- Backend: Node.js, Express.js  
+- Tools: Git, GitHub, VS Code  
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Connect with me
+- Email:yadukc1254@gmail.com 
+- LinkedIn: 
+- Portfolio: 
